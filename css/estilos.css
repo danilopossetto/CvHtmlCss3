@@ -1,0 +1,464 @@
+
+
+/* General */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;/*Define qué letra se usa. Ponemos varias por si la computadora del usuario no tiene la primera.*/
+    margin: 0; /*"Limpiamos" la pantalla para tener el control total nosotros.*/
+    padding: 0;
+    background-color: #F8F8FA; /*color de fondo de toda la pantalla.*/
+    color: #2C3E50; /*Color texto */
+    text-align: center; /*Centra todo el contenido (texto e imágenes) de forma horizontal.*/
+    line-height: 1.6; /*Interlineado*/
+}
+
+/* Encabezado */
+.header-principal {
+    background-color: #ffffff; 
+    padding: 40px 0;
+    border-bottom: 2px solid #A7A9AC; /*Linea divisoria*/
+}
+
+.contenedor-foto {
+    margin-bottom: 20px; /*Separa el borde inferior de la foto del nombre*/
+}
+
+.foto-perfil {
+    border-radius: 50%; /* Foto circular */
+    border: 4px solid #ECF0F1; 
+    box-shadow: 0 0 15px rgba(167, 169, 172, 0.3); /*Sombra al borde de la foto*/
+    width: 150px; /* Tamaño de la foto */
+    height: 150px;
+}
+
+h1 {
+    color: #2C3E50;
+    letter-spacing: 3px; /*Es el espacio entre cada letra*/
+}
+
+h2 {
+    color: #A7A9AC; 
+    letter-spacing: 1px;
+}
+
+/* Menú de Navegación */
+.menu-navegacion ul {
+    list-style: none; /* Quita los puntos */
+    display: flex; /*Hace que los elementos se pongan uno al lado del otro automáticamente.*/
+    justify-content: center;/*Centra los botones dentro del menú.*/
+    flex-wrap: wrap; /* Para móviles */
+    gap: 15px; /*Espacio entre botones*/
+    margin-top: 30px;
+}
+
+.menu-navegacion li {
+    margin: 0;
+}
+
+.menu-navegacion a {
+    text-decoration: none; /*Quita el subrayado azul que traen los links*/
+    color: #2C3E50; 
+    background-color: #ECF0F1; 
+    padding: 12px 24px;
+    border-radius: 25px; /* Botones más redondeados */
+    font-weight: bold;
+    font-size: 0.9rem; /*Letra un poco mas chica que la que por defecto del neavegador*/
+    border: 1px solid transparent; /* Para que el borde no mueva el botón en el hover */
+    transition: all 0.3s ease; /* Transición suave para todos los efectos */
+}
+
+/* Efecto Hover (Cuando pasas el mouse) */
+.menu-navegacion a:hover {
+    color: #ffffff; /* Texto blanco */
+    background-color: #A7A9AC; /* Superficie Lunar */
+    transform: translateY(-3px); /* Pequeño salto hacia arriba */
+    box-shadow: 0 4px 8px rgba(167, 169, 172, 0.4); /* Sombra al flotar */
+    border-color: #A7A9AC;
+}
+
+/* Sección de Bienvenida */
+.contenido-bienvenida {
+    padding: 50px 20px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Pie de página */
+footer {
+    margin-top: 60px;
+    padding: 30px 20px;
+    font-size: 0.85rem;
+    color: #A7A9AC;
+    border-top: 1px solid #ECF0F1;
+    background-color: #ffffff;
+}
+
+/* --- ESTILOS ESPECÍFICOS PARA CONTACTO --- */
+
+/* Contenedor para centrar el contenido */
+.contenedor-principal {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* La lista de datos (Email, Tel, Ubicación) */
+.lista-datos {
+    list-style: none; /* Quitamos los puntos */
+    padding: 0;
+    text-align: left; /* Alineamos a la izquierda para que sea más legible */
+    display: inline-block; /* Para que el bloque se centre */
+}
+
+.lista-datos li {
+    background-color: #ffffff;
+    margin-bottom: 10px;
+    padding: 15px 25px;
+    border-radius: 10px;
+    border-left: 5px solid #A7A9AC; /* El detalle lunar a la izquierda */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.lista-datos a {
+    color: #2C3E50;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Redes Sociales como botones pequeños */
+.lista-redes {
+    list-style: none;
+    padding: 0;
+    display: flex; /* Para que los botones queden al lado*/
+    justify-content: center;
+    gap: 20px; /* Para que no se toquen los botones*/
+}
+
+.lista-redes a {
+    text-decoration: none;
+    color: white;
+    background-color: #2C3E50; 
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.lista-redes a:hover {
+    background-color: #A7A9AC; /* Cambia al gris medio al pasar el mouse */
+}
+
+/* El divisor <hr> decorado */
+.divisor {
+    border: 0;
+    height: 1px;
+    background-color: #ECF0F1;
+    margin: 40px 0;
+}
+
+/* --- ESTILOS ESPECÍFICOS PARA DATOS PERSONALES --- */
+
+.ficha-datos {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    max-width: 450px;
+    margin: 20px auto;
+}
+
+.dato-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #ECF0F1;
+}
+
+.etiqueta {
+    font-weight: bold;
+    color: #A7A9AC;
+    font-size: 0.85rem;
+}
+
+.valor {
+    color: #2C3E50;
+}
+
+/* --- SECCIÓN EDUCACIÓN (Tarjetas de Formación) --- */
+
+.item-educacion {
+    background-color: #ffffff;    
+    padding: 25px;                /* Espacio interno para que el texto "respire" */
+    margin-bottom: 20px;          /* Espacio entre una tarjeta y otra */
+    border-radius: 0 15px 15px 0; /* Bordes redondeados solo a la derecha */
+    border-left: 5px solid #A7A9AC; /* El "toque lunar": línea gris a la izquierda */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03); /* Sombra muy suave para dar profundidad */
+    transition: transform 0.3s ease, border-left-color 0.3s ease;
+}
+
+/* Efecto cuando el reclutador pasa el mouse */
+.item-educacion:hover {
+    transform: translateX(10px);   /* La tarjeta se mueve 10px a la derecha */
+    border-left-color: #2C3E50;    /* La línea cambia a un gris más oscuro y fuerte */
+}
+
+.cabecera-educacion {
+    display: flex;
+    justify-content: space-between; /* Título a la izquierda, Año a la derecha */
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+
+.cabecera-educacion h3 {
+    margin: 0;
+    color: #2C3E50;
+    font-size: 1.2rem;
+}
+
+/* Estilo para el año (tipo etiqueta/pill) */
+.anio {
+    background-color: #ECF0F1;     /* Gris muy clarito */
+    color: #A7A9AC;                /* Gris medio */
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    white-space: nowrap;           /* Evita que el año se parta en dos líneas */
+}
+
+.institucion {
+    color: #A7A9AC;
+    font-weight: 500;
+    margin: 5px 0;
+}
+
+.descripcion {
+    font-size: 0.95rem;
+    color: #5D6D7E;                /* Un gris intermedio para el texto explicativo */
+    line-height: 1.5;              /* Mejora la lectura entre líneas */
+}
+
+/* MEDIA QUERIES
+instrucciones condicionales. Le dicen al navegador: 
+Si la pantalla es más chica que X cantidad de píxeles
+cambiá estas reglas de diseño*/
+
+/* Cuando la pantalla mida menos de 600px (Celulares) */
+@media (max-width: 600px) {
+    
+    .contenedor-principal {
+        padding: 10px; /* Menos espacio a los costados para aprovechar la pantalla */
+    }
+
+    .lista-datos li {
+        text-align: center; /* Centramos el texto para que se vea mejor en vertical */
+        border-left: none;  /* Quitamos el borde lateral... */
+        border-top: 5px solid #A7A9AC; /* ...y lo ponemos arriba para que sea un "techo" */
+    }
+
+    .lista-redes {
+        flex-direction: column; /* Ponemos un botón de red social arriba del otro */
+        width: 100%;
+    }
+
+    .lista-redes li, .lista-redes a {
+        width: 100%; /* Que los botones ocupen todo el ancho del celular */
+        display: block;
+        box-sizing: border-box;
+    }
+}
+
+/* --- ESTILOS ESPECÍFICOS PARA IDIOMAS E INTERESES --- */
+
+.seccion-doble {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.tarjeta-info {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: left; /* Para que las listas se lean mejor */
+    border-top: 5px solid #A7A9AC; 
+}
+
+.tarjeta-info h3 {
+    margin-top: 0;
+    color: #2C3E50;
+    font-size: 1.3rem;
+    border-bottom: 2px solid #ECF0F1;
+    padding-bottom: 10px;
+}
+
+.tarjeta-info ul {
+    padding-left: 20px;
+}
+
+.tarjeta-info li {
+    margin-bottom: 10px;
+    color: #5D6D7E;
+}
+
+/* Ajuste para celulares */
+@media (max-width: 600px) {
+    .seccion-doble {
+        flex-direction: column;
+        align-items: center;
+    }
+    .tarjeta-info {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* --- ESTILOS PARA EL PORTFOLIO --- */
+
+.grilla-proyectos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /*cuando se ageregen mas proyectos, se pondrán uno al lado del otro automáticamente, y si la pantalla es chica (celular), se apilarán solos.*/
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.tarjeta-proyecto {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    border-top: 5px solid #A7A9AC; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-proyecto:hover {
+    transform: translateY(-10px); /* El proyecto "vuela" un poco al pasar el mouse */
+}
+
+.encabezado-proyecto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.encabezado-proyecto h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #2C3E50;
+}
+
+/* Etiqueta pequeña para la tecnología (ej: HTML5) */
+.tag {
+    background-color: #ECF0F1;
+    color: #A7A9AC;
+    padding: 3px 10px;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+/* Estilo del botón de GitHub dentro del proyecto */
+.boton-github {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #2C3E50;
+    color: white !important;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: 0.3s;
+}
+
+.boton-github:hover {
+    background-color: #A7A9AC;
+}
+
+/* Estilos para la sección del formulario */
+
+/* --- ESTILOS ESPECÍFICOS PARA EL FORMULARIO (PALETA LUNAR) --- */
+
+.seccion-formulario {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 5px solid #A7A9AC; /* Detalle lunar igual que en Educación */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    max-width: 600px;
+    margin: 30px auto;
+    text-align: left; /* Alineamos el texto a la izquierda para mejor lectura */
+}
+
+.seccion-formulario h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.seccion-formulario p {
+    margin-bottom: 20px;
+}
+
+.seccion-formulario label {
+    display: block;
+    font-weight: bold;
+    color: #A7A9AC; 
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+
+.seccion-formulario input[type="text"],
+.seccion-formulario input[type="email"],
+.seccion-formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ECF0F1; 
+    background-color: #F8F8FA; 
+    border-radius: 8px;
+    font-family: inherit;
+    color: #2C3E50;
+    box-sizing: border-box; /* Fundamental para que no se salga del margen */
+    transition: border-color 0.3s;
+}
+
+.seccion-formulario input:focus,
+.seccion-formulario textarea:focus {
+    outline: none; /*quitar el borde resaltado por defecto*/
+    border-color: #A7A9AC; 
+}
+
+
+.seccion-formulario button {
+    background-color: #2C3E50; 
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer; /*transforma en la manito con el dedo índice levantado*/
+    transition: 0.3s;
+    font-size: 1rem;
+    width: 100%; /* Botón ancho para móviles */
+}
+
+.seccion-formulario button:hover {
+    background-color: #A7A9AC; /* Cambia al pasar el mouse */
+    transform: translateY(-2px); /* Efecto de salto igual que tu menú */
+    box-shadow: 0 4px 8px rgba(167, 169, 172, 0.4);
+}
+
+/* Ajuste para que el formulario sea responsivo en celulares */
+@media (max-width: 600px) {
+    .seccion-formulario {
+        padding: 20px;
+        margin: 20px 10px;
+        border-left: none;
+        border-top: 5px solid #A7A9AC; 
+    }
+}
